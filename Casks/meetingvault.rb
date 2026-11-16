@@ -1,6 +1,6 @@
 cask "meetingvault" do
-  version "0.3.9"
-  sha256 "2b112e884c7391310f7e68ba5823ff1f295356e155a0677ec821b4a0a87fb920"
+  version "0.3.10"
+  sha256 "9273e041559c03493809053397bc10a858ca9f114572f116d7ae2bde8e5c60f3"
 
   url "https://getmeetingvault.com/releases/MeetingVault-#{version}.dmg"
   name "MeetingVault"
